@@ -1,0 +1,76 @@
+index.html 
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<title>Nuestros 4 años ❤️</title>
+<link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+<iframe  id="ytmusic2 width="0" height="0"
+src="https://www.youtube.com/embed/7LDf9-SV8mA?autoplay=1&loop=1&playlist=7LDf9-SV8mA"
+frameborder="0"
+allow="autoplay">
+</iframe>
+
+<div class="container">
+
+    <h1 class="fade-in">Feliz Aniversario ❤️</h1>
+
+    <p class="fade-in delay">4 años contigo… y elegiría mil veces más 💖</p>
+
+    <button onclick="activarMusica()">🎵 Reproducir nuestra canción</button>
+
+    <!-- Galería -->
+    <div class="galeria">
+        <img src="foto1.jpg">
+        <img src="foto2.jpg">
+        <img src="foto3.jpg">
+        <img src="foto4.jpg">
+        <img src="foto5.jpg">
+        <img src="foto6.jpg">
+        <img src="foto7.jpg">
+        <img src="foto8.jpg">
+        <img src="foto9.jpg">
+        <img src="foto10.jpg">
+        <img src="foto11.jpg">
+        <img src="foto12.jpg">
+        <img src="foto13.jpg">
+    </div>
+
+    <!-- Frase del día -->
+    <h2>💌 Mensaje del día</h2>
+    <p id="frase"></p>
+
+    <!-- Emociones -->
+    <h2>¿Cómo te sientes hoy?</h2>
+
+    <div class="botones">
+        <button class="azul" onclick="mensaje('triste')">😢 Triste</button>
+        <button class="naranja" onclick="mensaje('frustrada')">😣 Frustrada</button>
+        <button class="verde" onclick="mensaje('feliz')">😊 Feliz</button>
+    </div>
+
+    <p id="mensaje"></p>
+
+    <!-- Carta -->
+    <button onclick="mostrarCarta()">💖 Ver carta</button>
+
+    <div id="carta" class="carta">
+        <p>
+        Gracias por estos 4 años…  
+        por cada momento, por cada risa, por cada abrazo.  
+        Eres mi lugar seguro, mi paz y mi motivación.  
+
+        Te amo hoy, mañana y siempre ❤️
+        </p>
+    </div>
+
+</div>
+
+<script src="script.js"></script>
+
+</body>
+</html>
